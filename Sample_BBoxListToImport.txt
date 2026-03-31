@@ -1,0 +1,17 @@
+# PalletTool import list
+# Project;Part;Width;Length;Height
+# ProjectA;Shelf_01;800;1200;600
+# ProjectA;Shelf_02;1000;2200;4150
+# ProjectB;Crate_01;2000;2200;4150
+
+
+
+ProjectName;CustomBox1Name;1920;2864;2050
+
+ProjectName;CustomBox2Name;864;2148;510
+
+ProjectName;CustomBox3Name;1043;2041;510
+
+ProjectName;CustomBox4Name;1375;2194;575
+
+ProjectName;EUR_Pallet;800;1200;500

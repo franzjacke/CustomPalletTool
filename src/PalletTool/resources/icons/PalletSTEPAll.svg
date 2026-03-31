@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Shadow document (back) -->
+  <rect x="10" y="8" width="36" height="48" rx="2" fill="#E0EEFF" stroke="#336699" stroke-width="1" opacity="0.7"/>
+  <!-- Shadow document (middle) -->
+  <rect x="7"  y="6" width="36" height="48" rx="2" fill="#EEF4FF" stroke="#336699" stroke-width="1" opacity="0.8"/>
+  <!-- Front document -->
+  <rect x="4"  y="4" width="36" height="48" rx="2" fill="#FFFFFF" stroke="#336699" stroke-width="1.5"/>
+  <!-- Folded corner -->
+  <polygon points="30,4 40,14 30,14" fill="#CCE0FF" stroke="#336699" stroke-width="1.5"/>
+  <!-- STEP text -->
+  <text x="6" y="32" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#336699">STEP</text>
+  <!-- ALL label -->
+  <text x="6" y="46" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#336699">ALL</text>
+  <!-- UP arrow (export) on right -->
+  <polygon points="49,24 63,24 56,10" fill="#2E8B57"/>
+  <rect    x="53" y="24" width="6" height="20" rx="1" fill="#2E8B57"/>
+</svg>

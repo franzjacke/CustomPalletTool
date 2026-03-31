@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Document body -->
+  <rect x="3" y="2" width="13" height="17" rx="1.2"
+        fill="white" stroke="#555" stroke-width="1.4"/>
+  <!-- Log lines -->
+  <line x1="6" y1="6.5"  x2="13" y2="6.5"  stroke="#444" stroke-width="1.1"/>
+  <line x1="6" y1="9.5"  x2="13" y2="9.5"  stroke="#444" stroke-width="1.1"/>
+  <line x1="6" y1="12.5" x2="10" y2="12.5" stroke="#444" stroke-width="1.1"/>
+  <!-- Magnifier (verbose/detail indicator) -->
+  <circle cx="17" cy="17" r="4.2" fill="none" stroke="#1a9" stroke-width="2"/>
+  <line x1="20.2" y1="20.2" x2="22.5" y2="22.5"
+        stroke="#1a9" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Small "+" inside magnifier to indicate more detail -->
+  <line x1="17" y1="14.8" x2="17" y2="19.2" stroke="#1a9" stroke-width="1.5"/>
+  <line x1="14.8" y1="17" x2="19.2" y2="17" stroke="#1a9" stroke-width="1.5"/>
+</svg>

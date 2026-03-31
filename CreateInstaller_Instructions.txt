@@ -1,0 +1,9 @@
+Installer
+
+INSTALL.md — full step-by-step guide (3 options: EXE, manual copy, symlink)
+installer/PalletTool_Setup.iss — Inno Setup 6 script
+To build the .exe:
+
+Install Inno Setup 6 (free)
+Right-click installer/PalletTool_Setup.iss → Compile
+Output: installer/Output/PalletTool_Setup.exe

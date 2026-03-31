@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Document background -->
+  <rect x="4" y="4" width="40" height="52" rx="2" fill="#FFFFFF" stroke="#AA0000" stroke-width="1.5"/>
+  <!-- Folded corner -->
+  <polygon points="34,4 44,14 34,14" fill="#FFCCCC" stroke="#AA0000" stroke-width="1.5"/>
+  <!-- PDF text in red -->
+  <text x="8" y="36" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#AA0000">PDF</text>
+  <!-- Lines suggesting content -->
+  <rect x="8"  y="42" width="24" height="2.5" rx="1" fill="#CCCCCC"/>
+  <rect x="8"  y="47" width="16" height="2.5" rx="1" fill="#CCCCCC"/>
+  <!-- UP arrow (export) on right -->
+  <polygon points="49,24 63,24 56,10" fill="#2E8B57"/>
+  <rect    x="53" y="24" width="6" height="20" rx="1" fill="#2E8B57"/>
+</svg>
